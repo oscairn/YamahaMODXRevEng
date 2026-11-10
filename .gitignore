@@ -1,0 +1,9 @@
+# Generated output and extracts from Yamaha content (never publish these)
+out/
+claude/
+selection.json
+
+# Local tools and build artefacts
+__pycache__/
+*.pyc
+.DS_Store
