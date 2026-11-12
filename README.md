@@ -34,6 +34,11 @@ Source documents: Yamaha *MONTAGE M Data List* (MW-H0, OS 3.0),
 https://data.yamaha.com/files/download/other_assets/7/2172427/MONTAGE-M_data_list_En_H0.pdf
 (not stored in the repo). Factory performances: the ESP plugin bundle (see `docs/pfm-format.md`).
 
+The MIT licence in `LICENSE` covers the code and the documentation written here. It does not
+cover the lists and tables in `data/` and `docs/` that were transcribed from Yamaha's Data List
+(names of performances, waveforms, arpeggios and drum kits, and the parameter tables); those
+remain Yamaha's.
+
 Quick start:
 
 ```
