@@ -7,3 +7,7 @@ selection.json
 __pycache__/
 *.pyc
 .DS_Store
+
+# ESP-specific research (private repo only)
+out/mcode/
+claude/
